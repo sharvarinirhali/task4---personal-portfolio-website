@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ff9800;
+    }
+
+    section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    #about, #projects, #contact {
+      background: #f4f4f4;
+      margin: 20px 0;
+      border-radius: 8px;
+    }
+
+    .project {
+      margin: 15px 0;
+      padding: 15px;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Sharvari's Portfolio</h1>
+    <p>Web Developer | Python | Machine Learning</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Sections -->
+  <section id="home">
+    <h2>Welcome!</h2>
+    <p>Explore my work and journey as a developer.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Engineering student passionate about web development, machine learning, and creative coding.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Responsive Landing Page</h3>
+      <p>A navigation menu with scroll and hover effects.</p>
+    </div>
+    <div class="project">
+      <h3>Image Classification</h3>
+      <p>Deep learning project using TensorFlow/Keras.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: sharvari@example.com</p>
+    <p>LinkedIn: linkedin.com/in/sharvari</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sharvari | Portfolio Website</p>
+  </footer>
+
+  <!-- Internal JavaScript -->
+  <script>
+    // Smooth scroll effect for navigation
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+          .scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+</html>
